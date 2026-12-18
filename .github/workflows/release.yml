@@ -41,7 +41,7 @@ concurrency:
 jobs:
   ffmpeg:
     name: Build ffmpeg Stack
-    runs-on: macos-15-intel
+    runs-on: macos-26
     outputs:
       cache-key: ${{ steps.ffmpeg-key.outputs.key }}
 
@@ -75,7 +75,7 @@ jobs:
 
   build:
     name: Build ${{ matrix.deploy_format }}
-    runs-on: macos-15-intel
+    runs-on: macos-26
     needs: ffmpeg
     permissions:
       contents: write
